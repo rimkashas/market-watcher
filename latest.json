@@ -49,7 +49,7 @@
   {
    "id": "news",
    "nav": "News",
-   "html": "<section class=\"block card news-card\"><h2>Top news <span class=\"tag soft\">2026-12-01 06:24 Vilnius (UTC+2)</span></h2><ul class=\"news-list\"><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc\" rel=\"noopener\" target=\"_blank\">Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC</a></div><div class=\"news-blurb\"> The Truth Social owner repaid $883.5 million in convertible notes and says it will…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw\" rel=\"noopener\" target=\"_blank\">Cosmos Hub validators halt blockchain to patch security flaw</a></div><div class=\"news-blurb\"> The precautionary halt comes less than three months after it suspended block production in…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148\" rel=\"noopener\" target=\"_blank\">CFTC nominees clear Senate Committee as prediction markets, staffing take center stage</a></div><div class=\"news-blurb\"> The Senate Agriculture Committee took one step closer to confirming President Donald Trump's picks…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures\" rel=\"noopener\" target=\"_blank\">Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features</a></div><div class=\"news-blurb\"> A new signature scheme would allow Bitcoin users to monitor funds without exposing spending…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote\" rel=\"noopener\" target=\"_blank\">U.S</a></div><div class=\"news-blurb\"> The Commodity Futures Trading Commission is closer to shedding the unusual status as a…</div></li></ul></section>"
+   "html": "<section class=\"block card news-card\"><h2>Top news <span class=\"tag soft\">2026-12-01 06:26 Vilnius (UTC+2)</span></h2><ul class=\"news-list\"><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc\" rel=\"noopener\" target=\"_blank\">Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC</a></div><div class=\"news-blurb\"> The Truth Social owner repaid $883.5 million in convertible notes and says it will…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw\" rel=\"noopener\" target=\"_blank\">Cosmos Hub validators halt blockchain to patch security flaw</a></div><div class=\"news-blurb\"> The precautionary halt comes less than three months after it suspended block production in…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148\" rel=\"noopener\" target=\"_blank\">CFTC nominees clear Senate Committee as prediction markets, staffing take center stage</a></div><div class=\"news-blurb\"> The Senate Agriculture Committee took one step closer to confirming President Donald Trump's picks…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures\" rel=\"noopener\" target=\"_blank\">Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features</a></div><div class=\"news-blurb\"> A new signature scheme would allow Bitcoin users to monitor funds without exposing spending…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote\" rel=\"noopener\" target=\"_blank\">U.S</a></div><div class=\"news-blurb\"> The Commodity Futures Trading Commission is closer to shedding the unusual status as a…</div></li></ul></section>"
   },
   {
    "id": "onchain",
@@ -2821,26 +2821,26 @@
    },
    "gate": {
     "7d": {
-     "n": 54,
-     "n_live": 12,
+     "n": 55,
+     "n_live": 13,
      "n_backtest": 42,
-     "brier_raw": 0.4811,
-     "brier_cal": 0.5016,
+     "brier_raw": 0.4803,
+     "brier_cal": 0.4996,
      "min_n": 20,
      "pass": false,
      "shown": "raw",
      "reason": "calibrated not yet better than raw"
     },
     "1m": {
-     "n": 10,
+     "n": 11,
      "n_live": 0,
-     "n_backtest": 10,
-     "brier_raw": 0.6072,
-     "brier_cal": 0.6531,
+     "n_backtest": 11,
+     "brier_raw": 0.6013,
+     "brier_cal": 0.6474,
      "min_n": 20,
      "pass": false,
      "shown": "raw",
-     "reason": "only 10 of 20 matured calibrated calls"
+     "reason": "only 11 of 20 matured calibrated calls"
     }
    },
    "shown": {
@@ -2864,12 +2864,12 @@
    },
    "per_horizon": {
     "7d": {
-     "n": 60,
+     "n": 61,
      "w": 0.35,
      "freq": {
-      "Base": 61.9,
+      "Base": 62.5,
       "Bull": 1.6,
-      "Bear": 36.5
+      "Bear": 35.9
      },
      "raw": {
       "Base": 45,
@@ -2883,12 +2883,12 @@
      }
     },
     "1m": {
-     "n": 40,
+     "n": 41,
      "w": 0.35,
      "freq": {
-      "Base": 25.6,
+      "Base": 25.0,
       "Bull": 2.3,
-      "Bear": 72.1
+      "Bear": 72.7
      },
      "raw": {
       "Base": 39,
@@ -2904,20 +2904,20 @@
    },
    "backtest": {
     "7d": {
-     "n": 60,
-     "n_adjusted": 54,
-     "brier_raw": 0.4815,
-     "brier_cal": 0.4999,
-     "brier_raw_adjusted_only": 0.4811,
-     "brier_cal_adjusted_only": 0.5016
+     "n": 61,
+     "n_adjusted": 55,
+     "brier_raw": 0.4808,
+     "brier_cal": 0.4982,
+     "brier_raw_adjusted_only": 0.4803,
+     "brier_cal_adjusted_only": 0.4996
     },
     "1m": {
-     "n": 40,
-     "n_adjusted": 10,
-     "brier_raw": 0.6027,
-     "brier_cal": 0.6141,
-     "brier_raw_adjusted_only": 0.6072,
-     "brier_cal_adjusted_only": 0.6531
+     "n": 41,
+     "n_adjusted": 11,
+     "brier_raw": 0.6012,
+     "brier_cal": 0.6136,
+     "brier_raw_adjusted_only": 0.6013,
+     "brier_cal_adjusted_only": 0.6474
     }
    },
    "error": null
