@@ -14,7 +14,7 @@
   {
    "id": "ahead",
    "nav": "Week ahead",
-   "html": "<section class=\"block card wk wk-week\"><h2>Week ahead <span class=\"tag\">to Fri Dec 4</span></h2><div class=\"wk-two\"><div class=\"wk-sc\"><h3>7d · raw odds</h3><table class=\"wk-t\"><thead><tr><th>Scenario</th><th class=\"num\">Odds</th><th class=\"num\">1w Δ</th><th class=\"num\">BTC</th><th>RSDH by rule</th></tr></thead><tbody><tr class=\"bull\"><td>Bull</td><td class=\"num big wk-p\">13%</td><td class=\"num\">−4 pp</td><td class=\"num\">&gt; $67.0k</td><td><span class=\"wk-badge sm warn\">BULL</span></td></tr><tr class=\"base\"><td>Base</td><td class=\"num big wk-p\">45%</td><td class=\"num\">−2 pp</td><td class=\"num\">$55.0k–$67.0k</td><td><span class=\"wk-badge sm neg\">CASH</span> · BULL ≥ $62.9k</td></tr><tr class=\"bear\"><td>Bear</td><td class=\"num big wk-p\">42%</td><td class=\"num\">+6 pp</td><td class=\"num\">&lt; $55.0k</td><td><span class=\"wk-badge sm neg\">CASH</span></td></tr></tbody><tfoot><tr><td>Σ</td><td class=\"num\">100%</td><td></td><td class=\"num\">BULL ≥ $62.9k</td><td><b>Stay CASH 42–87%</b> · Flip 13–58%</td></tr></tfoot></table></div><div class=\"wk-sc\"><h3>1m · raw odds</h3><table class=\"wk-t\"><thead><tr><th>Scenario</th><th class=\"num\">Odds</th><th class=\"num\">1w Δ</th><th class=\"num\">BTC</th><th>RSDH by rule</th></tr></thead><tbody><tr class=\"bull\"><td>Bull</td><td class=\"num big wk-p\">18%</td><td class=\"num\">−1 pp</td><td class=\"num\">&gt; $72.0k</td><td><span class=\"wk-badge sm warn\">BULL</span></td></tr><tr class=\"base\"><td>Base</td><td class=\"num big wk-p\">39%</td><td class=\"num\">−3 pp</td><td class=\"num\">$48.0k–$72.0k</td><td><span class=\"wk-badge sm neg\">CASH</span> · BULL ≥ $61.3k</td></tr><tr class=\"bear\"><td>Bear</td><td class=\"num big wk-p\">43%</td><td class=\"num\">+4 pp</td><td class=\"num\">&lt; $48.0k</td><td><span class=\"wk-badge sm neg\">CASH</span></td></tr></tbody><tfoot><tr><td>Σ</td><td class=\"num\">100%</td><td></td><td class=\"num\">BULL ≥ $61.3k</td><td><b>Stay CASH 43–82%</b> · Flip 18–57%</td></tr></tfoot></table></div></div></section>"
+   "html": "<style>.mx-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,2fr);gap:8px;margin:8px 0 2px}.mx-b{border:1px solid var(--border);border-radius:8px;padding:7px 10px;min-width:0}.mx-b .lbl{font-size:.64rem;color:var(--dim);letter-spacing:.03em;text-transform:uppercase}.mx-b .val{font-size:1rem;font-weight:600;margin-top:2px}.mx-b .val small{font-size:.62em;font-weight:500;color:var(--dim);margin-left:4px}.mx-cy{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:3px}.mx-cy div{min-width:0}.mx-cy .k{display:block;font-size:.62rem;color:var(--dim)}.mx-cy b{font-size:.84rem}.mx-cy b.pos,.mx-b .pos{color:var(--pos)}.mx-cy b.neg,.mx-b .neg{color:var(--neg)}.mx-cy b.flat{color:var(--dim)}.mx-d{font-size:.64rem;color:var(--dim);margin-top:2px}.mx-mom{margin-top:6px;gap:6px;flex-wrap:wrap}.mx-mom b.neg{color:var(--neg)}.mx-mom b.pos{color:var(--pos)}.wk-rule{font-size:.68rem;color:var(--dim);margin:4px 2px 0}.wk-rule b{color:var(--ink,inherit);font-weight:600}@media (max-width:700px){.mx-row{grid-template-columns:1fr}.mx-cy{grid-template-columns:repeat(2,minmax(0,1fr))}}</style><section class=\"block card wk wk-week\"><h2>Week ahead <span class=\"tag\">to Fri Dec 4</span></h2><div class=\"wk-two\"><div class=\"wk-sc\"><h3>7d · raw odds</h3><table class=\"wk-t\"><thead><tr><th>Scenario</th><th class=\"num\">Odds</th><th class=\"num\">1w Δ</th><th class=\"num\">BTC</th><th>RSDH by rule</th></tr></thead><tbody><tr class=\"bull\"><td>Bull</td><td class=\"num big wk-p\">13%</td><td class=\"num\">−4 pp</td><td class=\"num\">&gt; $67.0k</td><td><span class=\"wk-badge sm warn\">BULL</span></td></tr><tr class=\"base\"><td>Base</td><td class=\"num big wk-p\">45%</td><td class=\"num\">−2 pp</td><td class=\"num\">$55.0k–$67.0k</td><td><span class=\"wk-badge sm neg\">CASH</span> · BULL ≥ $62.9k</td></tr><tr class=\"bear\"><td>Bear</td><td class=\"num big wk-p\">42%</td><td class=\"num\">+6 pp</td><td class=\"num\">&lt; $55.0k</td><td><span class=\"wk-badge sm neg\">CASH</span></td></tr></tbody><tfoot><tr><td>Σ</td><td class=\"num\">100%</td><td></td><td class=\"num\">BULL ≥ $62.9k</td><td><b>Stay CASH 42–87%</b> · Flip 13–58%</td></tr></tfoot></table><p class=\"wk-rule\">Rule check <b>13 / 50 / 37</b> · max gap 5 pp · Bear 1d −1 pp</p></div><div class=\"wk-sc\"><h3>1m · raw odds</h3><table class=\"wk-t\"><thead><tr><th>Scenario</th><th class=\"num\">Odds</th><th class=\"num\">1w Δ</th><th class=\"num\">BTC</th><th>RSDH by rule</th></tr></thead><tbody><tr class=\"bull\"><td>Bull</td><td class=\"num big wk-p\">18%</td><td class=\"num\">−1 pp</td><td class=\"num\">&gt; $72.0k</td><td><span class=\"wk-badge sm warn\">BULL</span></td></tr><tr class=\"base\"><td>Base</td><td class=\"num big wk-p\">39%</td><td class=\"num\">−3 pp</td><td class=\"num\">$48.0k–$72.0k</td><td><span class=\"wk-badge sm neg\">CASH</span> · BULL ≥ $61.3k</td></tr><tr class=\"bear\"><td>Bear</td><td class=\"num big wk-p\">43%</td><td class=\"num\">+4 pp</td><td class=\"num\">&lt; $48.0k</td><td><span class=\"wk-badge sm neg\">CASH</span></td></tr></tbody><tfoot><tr><td>Σ</td><td class=\"num\">100%</td><td></td><td class=\"num\">BULL ≥ $61.3k</td><td><b>Stay CASH 43–82%</b> · Flip 18–57%</td></tr></tfoot></table><p class=\"wk-rule\">Rule check <b>13 / 45 / 42</b> · max gap 6 pp · Bear 1d −2 pp</p></div></div></section>"
   },
   {
    "id": "changes",
@@ -39,7 +39,7 @@
   {
    "id": "leading",
    "nav": "Leading",
-   "html": "<style>\n.li-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:8px}\n.li-tile{min-width:0}\n.li-tile .val small{font-size:.62em;font-weight:500;color:var(--dim);margin-left:3px}\n.li-chip{display:inline-block;margin-left:4px;padding:0 5px;border-radius:999px;font-size:9.5px;font-weight:500;letter-spacing:.02em;text-transform:none;color:var(--dim);border:1px solid var(--border);white-space:nowrap;vertical-align:1px}\n.li-x{font-size:.64rem;color:var(--dim);margin-top:3px}\n.li-sig{display:inline-block;margin-top:5px;font-size:.66rem;font-weight:600;letter-spacing:.02em}\n.li-sig.pos{color:var(--pos)} .li-sig.neg{color:var(--neg)} .li-sig.acc{color:var(--accent)} .li-sig.flat{color:var(--dim)}\n@media (max-width:900px){.li-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}\n@media (max-width:560px){.li-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mw-leading h2 .tag.soft{display:none}.li-tile{padding:7px 8px!important}}\n</style><section class=\"block card mw-leading\"><h2>Leading indicators </h2><div class=\"li-grid\"><div class=\"hm li-tile\"><div class=\"lbl\">Global liquidity <span class=\"li-chip\" title=\"Weekly · obs Wed 11-25; ECB weekly 11-20, BOJ monthly 10-01 (delayed); PBOC not included\">Weekly · obs Nov 25</span></div><div class=\"val\">−0.62% <small>4w</small></div><div class=\"roc\"><span class=\"r neg\" title=\"FRED weekly (Fed H.4.1 assets, TGA, RRP; ECB, BOJ, FX) series vs obs 2026-11-18\"><b>1w</b>−0.13%</span><span class=\"r neg\" title=\"FRED weekly (Fed H.4.1 assets, TGA, RRP; ECB, BOJ, FX) series vs obs 2026-10-28\"><b>4w</b>−0.62%</span><span class=\"r neg\" title=\"FRED weekly (Fed H.4.1 assets, TGA, RRP; ECB, BOJ, FX) series vs obs 2026-08-26\"><b>13w</b>−3.0%</span></div><span class=\"li-sig neg\" title=\"4w direction, read for crypto risk appetite\">↓ 4w deteriorating</span></div><div class=\"hm li-tile mw-hit mw-neg\"><div class=\"lbl\">Stablecoin supply <span class=\"li-chip\" title=\"DefiLlama total stablecoin supply\">Latest</span></div><div class=\"val\">$279.8B</div><div class=\"roc\"><span class=\"r neg\" title=\"vs run 2026-11-30 (run history)\"><b>1d</b>−0.23%</span><span class=\"r neg\" title=\"DefiLlama\"><b>7d</b>−0.92%</span><span class=\"r neg\" title=\"DefiLlama\"><b>30d</b>−5.2%</span></div><span class=\"li-sig neg\" title=\"7d direction, read for crypto risk appetite\">↓ 7d deteriorating</span></div><div class=\"hm li-tile li-etf mw-hit mw-neg\"><div class=\"lbl\">BTC ETF flows <span class=\"li-chip\" title=\"Farside Investors (farside.co.uk), US$ m, daily; latest complete US session\">Latest · Nov 27</span></div><div class=\"val\">−$389M <small>day</small></div><div class=\"roc\"><span class=\"r neg\" title=\"Farside daily flows to 2026-11-27\"><b>1d</b>−$389M</span><span class=\"r neg\" title=\"Farside daily flows to 2026-11-27\"><b>7d</b>−$1,643M</span><span class=\"r neg\" title=\"Farside daily flows to 2026-11-27\"><b>30d</b>−$6,406M</span></div><div class=\"etf-x\">5d −$2,312M · ETH day −$69M, 5d −$384M</div><span class=\"li-sig neg\">↓ 5d outflow</span></div><div class=\"hm li-tile\"><div class=\"lbl\">Coinbase premium <span class=\"li-chip\" title=\"Live · tickers; history = daily UTC closes\">Live</span></div><div class=\"val\">+0.005%</div><div class=\"roc\"><span class=\"r flat\" title=\"Coinbase BTC-USD, Binance BTC-USDT, Kraken USDT/USD series vs obs 2026-11-30\"><b>1d</b>−0.002 pp</span><span class=\"r pos\" title=\"Coinbase BTC-USD, Binance BTC-USDT, Kraken USDT/USD series vs obs 2026-11-24\"><b>7d</b>+0.018 pp</span><span class=\"r pos\" title=\"Coinbase BTC-USD, Binance BTC-USDT, Kraken USDT/USD series vs obs 2026-11-01\"><b>30d</b>+0.032 pp</span></div><span class=\"li-sig pos\" title=\"7d direction, read for crypto risk appetite\">↑ 7d improving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">Spot ÷ perp vol <span class=\"li-chip\" title=\"Live · rolling 24h; history = completed UTC days\">Live</span></div><div class=\"val\">0.107</div><div class=\"roc\"><span class=\"r flat\" title=\"OKX + Bybit public tickers/candles series vs obs 2026-11-30\"><b>1d</b>−1.7%</span><span class=\"r neg\" title=\"OKX + Bybit public tickers/candles series vs obs 2026-11-24\"><b>7d</b>−14.0%</span><span class=\"r neg\" title=\"OKX + Bybit public tickers/candles series vs obs 2026-11-01\"><b>30d</b>−30.1%</span></div><span class=\"li-sig neg\" title=\"7d direction, read for crypto risk appetite\">↓ 7d deteriorating</span></div><div class=\"hm li-tile\"><div class=\"lbl\">BTC DVOL <span class=\"li-chip\" title=\"Live · Deribit DVOL\">Live</span></div><div class=\"val\">51.8</div><div class=\"roc\"><span class=\"r flat\" title=\"Deribit get_volatility_index_data series vs obs 2026-11-30\"><b>1d</b>−0.6 pts</span><span class=\"r acc\" title=\"Deribit get_volatility_index_data series vs obs 2026-11-24\"><b>7d</b>−1.3 pts</span><span class=\"r acc\" title=\"Deribit get_volatility_index_data series vs obs 2026-11-01\"><b>30d</b>+11.5 pts</span></div><span class=\"li-sig acc\" title=\"7d direction, read for crypto risk appetite\">↓ 7d moving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">BTC 25Δ skew <span class=\"li-chip\" title=\"Live · computed from Deribit mark IV, expiry 25DEC26; history builds daily\">Live</span></div><div class=\"val\">+8.8 pts</div><div class=\"roc\"><span class=\"r neg\" title=\"Deribit get_book_summary_by_currency (BS delta) series vs obs 2026-11-30\"><b>1d</b>+1.0 pts</span><span class=\"r pos\" title=\"Deribit get_book_summary_by_currency (BS delta) series vs obs 2026-11-24\"><b>7d</b>−0.5 pts</span><span class=\"r na\" title=\"history building: first run stored 2026-12-01\"><b>30d</b><i>…</i></span></div><div class=\"li-x\">25DEC26 · put 53.2 / call 44.5</div><span class=\"li-sig pos\" title=\"7d direction, read for crypto risk appetite\">↓ 7d improving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">10Y real yield <span class=\"li-chip\" title=\"Latest · FRED obs 11-27\">Latest · Nov 27</span></div><div class=\"val\">2.79%</div><div class=\"roc\"><span class=\"r neg\" title=\"FRED DFII10 series vs obs 2026-11-25\"><b>1d</b>+6 bp</span><span class=\"r pos\" title=\"FRED DFII10 series vs obs 2026-11-19\"><b>5s</b>−9 bp</span><span class=\"r neg\" title=\"FRED DFII10 series vs obs 2026-10-28\"><b>20s</b>+12 bp</span></div><span class=\"li-sig pos\" title=\"5s direction, read for crypto risk appetite\">↓ 5s improving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">U.S. 2Y yield <span class=\"li-chip\" title=\"Latest · FRED obs 11-27\">Latest · Nov 27</span></div><div class=\"val\">4.69%</div><div class=\"roc\"><span class=\"r neg\" title=\"FRED DGS2 series vs obs 2026-11-25\"><b>1d</b>+8 bp</span><span class=\"r pos\" title=\"FRED DGS2 series vs obs 2026-11-19\"><b>5s</b>−7 bp</span><span class=\"r neg\" title=\"FRED DGS2 series vs obs 2026-10-28\"><b>20s</b>+2 bp</span></div><span class=\"li-sig pos\" title=\"5s direction, read for crypto risk appetite\">↓ 5s improving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">DXY <span class=\"li-chip\" title=\"Live/Delayed · Yahoo 12-01\">Delayed · Dec 1</span></div><div class=\"val\">104.35</div><div class=\"roc\"><span class=\"r flat\" title=\"Yahoo DX-Y.NYB series vs obs 2026-11-30\"><b>1d</b>−0.04%</span><span class=\"r flat\" title=\"Yahoo DX-Y.NYB series vs obs 2026-11-23\"><b>5s</b>+0.03%</span><span class=\"r neg\" title=\"Yahoo DX-Y.NYB series vs obs 2026-11-02\"><b>20s</b>+2.6%</span></div><span class=\"li-sig flat\" title=\"5s direction, read for crypto risk appetite\">→ 5s flat</span></div></div></section>"
+   "html": "<style>\n.li-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:8px}\n.li-tile{min-width:0}\n.li-tile .val small{font-size:.62em;font-weight:500;color:var(--dim);margin-left:3px}\n.li-chip{display:inline-block;margin-left:4px;padding:0 5px;border-radius:999px;font-size:9.5px;font-weight:500;letter-spacing:.02em;text-transform:none;color:var(--dim);border:1px solid var(--border);white-space:nowrap;vertical-align:1px}\n.li-x{font-size:.64rem;color:var(--dim);margin-top:3px}\n.li-sig{display:inline-block;margin-top:5px;font-size:.66rem;font-weight:600;letter-spacing:.02em}\n.li-sig.pos{color:var(--pos)} .li-sig.neg{color:var(--neg)} .li-sig.acc{color:var(--accent)} .li-sig.flat{color:var(--dim)}\n@media (max-width:900px){.li-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}\n@media (max-width:560px){.li-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mw-leading h2 .tag.soft{display:none}.li-tile{padding:7px 8px!important}}\n</style><section class=\"block card mw-leading\"><h2>Leading indicators </h2><div class=\"mx-row\"><div class=\"mx-b\"><div class=\"lbl\">Market regime</div><div class=\"val neg\">Deflation<small>since Nov 2</small></div><div class=\"mx-d\">Risk-on 2/13 · 15% · 1d +15 pp · 1w +15 pp · 1m +7 pp</div></div><div class=\"mx-b\"><div class=\"lbl\">BTC macro backdrop · 2–3m</div><div class=\"mx-cy\"><div><span class=\"k\">Macro backdrop</span><b class=\"neg\">Headwind</b> <small class=\"mx-d\">30%</small></div><div><span class=\"k\">Liquidity</span><b class=\"neg\">Headwind</b> <small class=\"mx-d\">25%</small></div><div><span class=\"k\">Monetary</span><b class=\"neg\">Headwind</b> <small class=\"mx-d\">40%</small></div><div><span class=\"k\">Risk appetite</span><b class=\"neg\">Headwind</b> <small class=\"mx-d\">25%</small></div></div></div></div><div class=\"li-grid\"><div class=\"hm li-tile\"><div class=\"lbl\">Global liquidity <span class=\"li-chip\" title=\"Weekly · obs Wed 11-25; ECB weekly 11-20, BOJ monthly 10-01 (delayed); PBOC not included\">Weekly · obs Nov 25</span></div><div class=\"val\">−0.62% <small>4w</small></div><div class=\"roc\"><span class=\"r neg\" title=\"FRED weekly (Fed H.4.1 assets, TGA, RRP; ECB, BOJ, FX) series vs obs 2026-11-18\"><b>1w</b>−0.13%</span><span class=\"r neg\" title=\"FRED weekly (Fed H.4.1 assets, TGA, RRP; ECB, BOJ, FX) series vs obs 2026-10-28\"><b>4w</b>−0.62%</span><span class=\"r neg\" title=\"FRED weekly (Fed H.4.1 assets, TGA, RRP; ECB, BOJ, FX) series vs obs 2026-08-26\"><b>13w</b>−3.0%</span></div><div class=\"li-x mx-liq\">3m ann. −11.4% <b class=\"neg\">Contracting</b> · 1w +0.8 pp · USD 3m +5.1% (+0.1 pp 1d) · MOVE 3m +28%</div><span class=\"li-sig neg\" title=\"4w direction, read for crypto risk appetite\">↓ 4w deteriorating</span></div><div class=\"hm li-tile mw-hit mw-neg\"><div class=\"lbl\">Stablecoin supply <span class=\"li-chip\" title=\"DefiLlama total stablecoin supply\">Latest</span></div><div class=\"val\">$279.8B</div><div class=\"roc\"><span class=\"r neg\" title=\"vs run 2026-11-30 (run history)\"><b>1d</b>−0.23%</span><span class=\"r neg\" title=\"DefiLlama\"><b>7d</b>−0.92%</span><span class=\"r neg\" title=\"DefiLlama\"><b>30d</b>−5.2%</span></div><span class=\"li-sig neg\" title=\"7d direction, read for crypto risk appetite\">↓ 7d deteriorating</span></div><div class=\"hm li-tile li-etf mw-hit mw-neg\"><div class=\"lbl\">BTC ETF flows <span class=\"li-chip\" title=\"Farside Investors (farside.co.uk), US$ m, daily; latest complete US session\">Latest · Nov 27</span></div><div class=\"val\">−$389M <small>day</small></div><div class=\"roc\"><span class=\"r neg\" title=\"Farside daily flows to 2026-11-27\"><b>1d</b>−$389M</span><span class=\"r neg\" title=\"Farside daily flows to 2026-11-27\"><b>7d</b>−$1,643M</span><span class=\"r neg\" title=\"Farside daily flows to 2026-11-27\"><b>30d</b>−$6,406M</span></div><div class=\"etf-x\">5d −$2,312M · ETH day −$69M, 5d −$384M</div><span class=\"li-sig neg\">↓ 5d outflow</span></div><div class=\"hm li-tile\"><div class=\"lbl\">Coinbase premium <span class=\"li-chip\" title=\"Live · tickers; history = daily UTC closes\">Live</span></div><div class=\"val\">+0.005%</div><div class=\"roc\"><span class=\"r flat\" title=\"Coinbase BTC-USD, Binance BTC-USDT, Kraken USDT/USD series vs obs 2026-11-30\"><b>1d</b>−0.002 pp</span><span class=\"r pos\" title=\"Coinbase BTC-USD, Binance BTC-USDT, Kraken USDT/USD series vs obs 2026-11-24\"><b>7d</b>+0.018 pp</span><span class=\"r pos\" title=\"Coinbase BTC-USD, Binance BTC-USDT, Kraken USDT/USD series vs obs 2026-11-01\"><b>30d</b>+0.032 pp</span></div><span class=\"li-sig pos\" title=\"7d direction, read for crypto risk appetite\">↑ 7d improving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">Spot ÷ perp vol <span class=\"li-chip\" title=\"Live · rolling 24h; history = completed UTC days\">Live</span></div><div class=\"val\">0.107</div><div class=\"roc\"><span class=\"r flat\" title=\"OKX + Bybit public tickers/candles series vs obs 2026-11-30\"><b>1d</b>−1.7%</span><span class=\"r neg\" title=\"OKX + Bybit public tickers/candles series vs obs 2026-11-24\"><b>7d</b>−14.0%</span><span class=\"r neg\" title=\"OKX + Bybit public tickers/candles series vs obs 2026-11-01\"><b>30d</b>−30.1%</span></div><span class=\"li-sig neg\" title=\"7d direction, read for crypto risk appetite\">↓ 7d deteriorating</span></div><div class=\"hm li-tile\"><div class=\"lbl\">BTC DVOL <span class=\"li-chip\" title=\"Live · Deribit DVOL\">Live</span></div><div class=\"val\">51.8</div><div class=\"roc\"><span class=\"r flat\" title=\"Deribit get_volatility_index_data series vs obs 2026-11-30\"><b>1d</b>−0.6 pts</span><span class=\"r acc\" title=\"Deribit get_volatility_index_data series vs obs 2026-11-24\"><b>7d</b>−1.3 pts</span><span class=\"r acc\" title=\"Deribit get_volatility_index_data series vs obs 2026-11-01\"><b>30d</b>+11.5 pts</span></div><span class=\"li-sig acc\" title=\"7d direction, read for crypto risk appetite\">↓ 7d moving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">BTC 25Δ skew <span class=\"li-chip\" title=\"Live · computed from Deribit mark IV, expiry 25DEC26; history builds daily\">Live</span></div><div class=\"val\">+8.8 pts</div><div class=\"roc\"><span class=\"r neg\" title=\"Deribit get_book_summary_by_currency (BS delta) series vs obs 2026-11-30\"><b>1d</b>+1.0 pts</span><span class=\"r pos\" title=\"Deribit get_book_summary_by_currency (BS delta) series vs obs 2026-11-24\"><b>7d</b>−0.5 pts</span><span class=\"r na\" title=\"history building: first run stored 2026-12-01\"><b>30d</b><i>…</i></span></div><div class=\"li-x\">25DEC26 · put 53.2 / call 44.5</div><span class=\"li-sig pos\" title=\"7d direction, read for crypto risk appetite\">↓ 7d improving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">10Y real yield <span class=\"li-chip\" title=\"Latest · FRED obs 11-27\">Latest · Nov 27</span></div><div class=\"val\">2.79%</div><div class=\"roc\"><span class=\"r neg\" title=\"FRED DFII10 series vs obs 2026-11-25\"><b>1d</b>+6 bp</span><span class=\"r pos\" title=\"FRED DFII10 series vs obs 2026-11-19\"><b>5s</b>−9 bp</span><span class=\"r neg\" title=\"FRED DFII10 series vs obs 2026-10-28\"><b>20s</b>+12 bp</span></div><span class=\"li-sig pos\" title=\"5s direction, read for crypto risk appetite\">↓ 5s improving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">U.S. 2Y yield <span class=\"li-chip\" title=\"Latest · FRED obs 11-27\">Latest · Nov 27</span></div><div class=\"val\">4.69%</div><div class=\"roc\"><span class=\"r neg\" title=\"FRED DGS2 series vs obs 2026-11-25\"><b>1d</b>+8 bp</span><span class=\"r pos\" title=\"FRED DGS2 series vs obs 2026-11-19\"><b>5s</b>−7 bp</span><span class=\"r neg\" title=\"FRED DGS2 series vs obs 2026-10-28\"><b>20s</b>+2 bp</span></div><span class=\"li-sig pos\" title=\"5s direction, read for crypto risk appetite\">↓ 5s improving</span></div><div class=\"hm li-tile\"><div class=\"lbl\">DXY <span class=\"li-chip\" title=\"Live/Delayed · Yahoo 12-01\">Delayed · Dec 1</span></div><div class=\"val\">104.35</div><div class=\"roc\"><span class=\"r flat\" title=\"Yahoo DX-Y.NYB series vs obs 2026-11-30\"><b>1d</b>−0.04%</span><span class=\"r flat\" title=\"Yahoo DX-Y.NYB series vs obs 2026-11-23\"><b>5s</b>+0.03%</span><span class=\"r neg\" title=\"Yahoo DX-Y.NYB series vs obs 2026-11-02\"><b>20s</b>+2.6%</span></div><span class=\"li-sig flat\" title=\"5s direction, read for crypto risk appetite\">→ 5s flat</span></div></div></section>"
   },
   {
    "id": "rsdh",
@@ -49,7 +49,7 @@
   {
    "id": "news",
    "nav": "News",
-   "html": "<section class=\"block card news-card\"><h2>Top news <span class=\"tag soft\">2026-12-01 21:20 Vilnius (UTC+2)</span></h2><ul class=\"news-list\"><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314\" rel=\"noopener\" target=\"_blank\">Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack</a></div><div class=\"news-blurb\"> Binance's lawyers are using onchain transactions to serve legal notices to get back stolen…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high\" rel=\"noopener\" target=\"_blank\">Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high</a></div><div class=\"news-blurb\"> Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory\" rel=\"noopener\" target=\"_blank\">Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life</a></div><div class=\"news-blurb\"> After days of speculation about broken encryption.</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193\" rel=\"noopener\" target=\"_blank\">52 Week Lows; Last Bidder Standing</a></div><div class=\"news-blurb\"> 52-Week Lows Crypto’s total market capitalization has hit a 52-week low.</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool\" rel=\"noopener\" target=\"_blank\">WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool</a></div><div class=\"news-blurb\"> World Liberty Financial said it repaid all debt secured by its WLFI token and…</div></li></ul></section>"
+   "html": "<section class=\"block card news-card\"><h2>Top news <span class=\"tag soft\">2026-12-01 23:31 Vilnius (UTC+2)</span></h2><ul class=\"news-list\"><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt\" rel=\"noopener\" target=\"_blank\">Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT</a></div><div class=\"news-blurb\"> José David Roa Santana traded hundreds of thousands of dollars with users sending funds…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324\" rel=\"noopener\" target=\"_blank\">Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote</a></div><div class=\"news-blurb\"> The Senate Banking Committee voted to send President Donald Trump's commissioner picks at the…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation\" rel=\"noopener\" target=\"_blank\">New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?</a></div><div class=\"news-blurb\"> Two nominees who worked on US crypto legislation could restore bipartisan leadership at the…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking\" rel=\"noopener\" target=\"_blank\">Anthropic Found a Way to Break Cryptography</a></div><div class=\"news-blurb\"> Anthropic's AI found a theoretical attack on post-quantum crypto.</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317\" rel=\"noopener\" target=\"_blank\">Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses</a></div><div class=\"news-blurb\"> Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical…</div></li></ul></section>"
   },
   {
    "id": "onchain",
@@ -59,7 +59,7 @@
   {
    "id": "structure",
    "nav": "Leverage",
-   "html": "<section class=\"block card structure-card\"><h2>Futures leverage &amp; structure</h2><div class=\"struct-compact\"><span>Market structure</span><div class=\"struct-chip mean-rev\">Mean reverting</div> <span class=\"mw-badge warn\" title=\"since Nov 24\">↻ was Trending down</span> <span>BTC 7d +1.0% · 30d -22.9%</span></div><div class=\"sig-grid\" style=\"margin-top:14px\"><div class=\"hm sig-neg mw-hit mw-warn\"><div class=\"lbl\">Futures positioning <span class=\"mw-badge warn\" title=\"since Nov 24\">↻ changed</span></div><div class=\"val word\">Leveraged Sell-Off</div><div class=\"roc\"><span class=\"r acc\" title=\"vs run 2026-11-30 (run history)\"><b>1d</b>+5.0%</span><span class=\"r acc\" title=\"CheckOnChain 7-day change\"><b>7d</b>+12.6%</span><span class=\"r na\" title=\"history building: first run stored 2026-12-01\"><b>30d</b><i>…</i></span></div><span class=\"sig neg\">🔴 Shorts pressing</span><div class=\"mw-was\">was: Leverage flush (Nov 24)</div></div><div class=\"hm sig-pos\"><div class=\"lbl\">Funding</div><div class=\"val word\">+6.8% ann.</div><div class=\"roc\"><span class=\"r acc\" title=\"vs run 2026-11-30 (run history)\"><b>1d</b>−0.3 pp</span><span class=\"r acc\" title=\"vs run 2026-11-24 (run history)\"><b>7d</b>+0.8 pp</span><span class=\"r acc\" title=\"vs run 2026-11-01 (run history)\"><b>30d</b>−3.7 pp</span></div><span class=\"sig pos\">🟢 Calm</span></div></div></section>"
+   "html": "<section class=\"block card structure-card\"><h2>Futures leverage &amp; structure</h2><div class=\"struct-compact\"><span>Market structure</span><div class=\"struct-chip mean-rev\">Mean reverting</div> <span class=\"mw-badge warn\" title=\"since Nov 24\">↻ was Trending down</span> <span>BTC 7d +1.0% · 30d -22.9%</span></div><div class=\"struct-compact mx-mom\"><span>Momentum</span><b class=\"neg\">Bearish</b> <span>z −2.0 (+0.1 1d)</span><span>· RV30 46%</span><span>· 7d $55.9k–$63.5k</span><span>· 1m $52.2k–$68.0k</span><span>· 20d band $54.5k–$71.3k</span></div><div class=\"sig-grid\" style=\"margin-top:14px\"><div class=\"hm sig-neg mw-hit mw-warn\"><div class=\"lbl\">Futures positioning <span class=\"mw-badge warn\" title=\"since Nov 24\">↻ changed</span></div><div class=\"val word\">Leveraged Sell-Off</div><div class=\"roc\"><span class=\"r acc\" title=\"vs run 2026-11-30 (run history)\"><b>1d</b>+5.0%</span><span class=\"r acc\" title=\"CheckOnChain 7-day change\"><b>7d</b>+12.6%</span><span class=\"r na\" title=\"history building: first run stored 2026-12-01\"><b>30d</b><i>…</i></span></div><span class=\"sig neg\">🔴 Shorts pressing</span><div class=\"mw-was\">was: Leverage flush (Nov 24)</div></div><div class=\"hm sig-pos\"><div class=\"lbl\">Funding</div><div class=\"val word\">+6.8% ann.</div><div class=\"roc\"><span class=\"r acc\" title=\"vs run 2026-11-30 (run history)\"><b>1d</b>−0.3 pp</span><span class=\"r acc\" title=\"vs run 2026-11-24 (run history)\"><b>7d</b>+0.8 pp</span><span class=\"r acc\" title=\"vs run 2026-11-01 (run history)\"><b>30d</b>−3.7 pp</span></div><span class=\"sig pos\">🟢 Calm</span></div><div class=\"hm sig-pos\"><div class=\"lbl\">Crowding · 4y pct</div><div class=\"val word\">22nd · Low</div><div class=\"roc\"><span class=\"r neg\"><b>1d</b>+3</span></div><div class=\"mw-was\">Funding 61 · STH-MVRV 7 · STH in profit 13 · STH-NUPL 7</div></div></div></section>"
   },
   {
    "id": "corr",
@@ -3133,6 +3133,254 @@
     "accumulate": false
    }
   }
+ },
+ "macro": {
+  "date": "2026-12-01",
+  "liquidity": {
+   "impulse_3m_ann_pct": -11.45,
+   "impulse_prev_week": -12.25,
+   "state": "Contracting",
+   "obs": "2026-11-25",
+   "usd_3m_pct": 5.11,
+   "move_3m_pct": 27.63,
+   "tlt_3m_pct": -2.43,
+   "collateral_down": false
+  },
+  "regime": {
+   "risk_on_pct": 15,
+   "risk_off_pct": 85,
+   "n": 13,
+   "on": 2,
+   "off": 11,
+   "growth": -0.8,
+   "inflation": -1.0,
+   "quadrant": "Deflation",
+   "risk_on_1d": 0,
+   "risk_on_1w": 0,
+   "risk_on_1m": 8,
+   "quadrant_since": "2026-11-02"
+  },
+  "backdrop": {
+   "liquidity": {
+    "supportive_pct": 25,
+    "n": 4,
+    "state": "Headwind",
+    "inputs": {
+     "fed_liquidity_13w_pct": {
+      "value": 0.8691,
+      "supportive": true
+     },
+     "move_63s_pct": {
+      "value": 27.6321,
+      "supportive": false
+     },
+     "term_premium_63s_chg": {
+      "value": 0.0339,
+      "supportive": false
+     },
+     "usd_broad_63s_pct": {
+      "value": 4.6789,
+      "supportive": false
+     }
+    }
+   },
+   "monetary": {
+    "supportive_pct": 40,
+    "n": 5,
+    "state": "Headwind",
+    "inputs": {
+     "effr_63s_chg": {
+      "value": 0.26,
+      "supportive": false
+     },
+     "us2y_minus_effr": {
+      "value": 0.85,
+      "supportive": false
+     },
+     "sofr_minus_iorb": {
+      "value": 0.13,
+      "supportive": false
+     },
+     "reserves_13w_pct": {
+      "value": 1.3242,
+      "supportive": true
+     },
+     "tga_to_reserves_13w_chg": {
+      "value": -2.068,
+      "supportive": true
+     }
+    }
+   },
+   "risk": {
+    "supportive_pct": 25,
+    "n": 4,
+    "state": "Headwind",
+    "inputs": {
+     "ig_oas_21s_chg": {
+      "value": 0.02,
+      "supportive": false
+     },
+     "hy_oas_21s_chg": {
+      "value": 0.16,
+      "supportive": false
+     },
+     "vix": {
+      "value": 21.96,
+      "supportive": false
+     },
+     "policy_uncertainty_30d_vs_1y_median": {
+      "value": -0.0364,
+      "supportive": true
+     }
+    }
+   },
+   "overall": {
+    "supportive_pct": 30,
+    "state": "Headwind"
+   }
+  },
+  "momentum": {
+   "close": 59539.5,
+   "close_date": "2026-11-30",
+   "z20": -1.98,
+   "state": "Bearish",
+   "rv30_ann_pct": 46.1,
+   "range_7d": [
+    55855,
+    63467
+   ],
+   "range_1m": [
+    52164,
+    67958
+   ],
+   "band_20d": [
+    54537,
+    71271
+   ],
+   "band_state": "In range"
+  },
+  "crowding": {
+   "percentile": 22,
+   "band": "Low",
+   "parts": {
+    "funding": 61,
+    "sth_mvrv": 7,
+    "sth_supply_profit": 13,
+    "sth_nupl": 7
+   },
+   "n": 4
+  },
+  "rule": {
+   "components": {
+    "regime": -0.7,
+    "liquidity": -1,
+    "usd": -1.0,
+    "momentum": -1,
+    "range": 0.0,
+    "crowding": 0.28,
+    "backdrop": -0.4
+   },
+   "7d": {
+    "Bull": 13,
+    "Base": 50,
+    "Bear": 37,
+    "score": -0.598,
+    "gap_vs_raw_pp": {
+     "Bull": 0,
+     "Base": -5,
+     "Bear": 5
+    },
+    "max_gap_pp": 5,
+    "needs_reason": false
+   },
+   "1m": {
+    "Bull": 13,
+    "Base": 45,
+    "Bear": 42,
+    "score": -0.677,
+    "gap_vs_raw_pp": {
+     "Bull": 5,
+     "Base": -6,
+     "Bear": 1
+    },
+    "max_gap_pp": 6,
+    "needs_reason": false
+   }
+  },
+  "prev": {
+   "date": "2026-11-30",
+   "liquidity": {
+    "impulse_3m_ann_pct": -11.45,
+    "impulse_prev_week": -12.25,
+    "state": "Contracting",
+    "obs": "2026-11-25",
+    "usd_3m_pct": 4.99,
+    "move_3m_pct": 35.08,
+    "tlt_3m_pct": -1.22,
+    "collateral_down": false
+   },
+   "momentum": {
+    "close": 59938.8,
+    "close_date": "2026-11-29",
+    "z20": -2.1,
+    "state": "Bearish",
+    "rv30_ann_pct": 46.3,
+    "range_7d": [
+     56215,
+     63909
+    ],
+    "range_1m": [
+     52486,
+     68449
+    ],
+    "band_20d": [
+     54123,
+     73100
+    ],
+    "band_state": "In range"
+   },
+   "crowding": {
+    "percentile": 19,
+    "band": "Low",
+    "parts": {
+     "funding": 62,
+     "sth_mvrv": 4,
+     "sth_supply_profit": 6,
+     "sth_nupl": 4
+    },
+    "n": 4
+   },
+   "regime": {
+    "risk_on_pct": 0,
+    "risk_off_pct": 92,
+    "n": 13,
+    "on": 0,
+    "off": 12,
+    "growth": -0.8,
+    "inflation": -1.0,
+    "quadrant": "Deflation"
+   },
+   "backdrop": {
+    "liquidity": 25,
+    "monetary": 40,
+    "risk": 25,
+    "overall": 30
+   },
+   "rule": {
+    "7d": {
+     "Bull": 12,
+     "Base": 50,
+     "Bear": 38
+    },
+    "1m": {
+     "Bull": 11,
+     "Base": 45,
+     "Bear": 44
+    }
+   }
+  },
+  "schema": "market_watcher.macro_signals.v1",
+  "sources": "FRED, Yahoo Finance closes, Coinbase/BTC daily closes, CheckOnChain"
  },
  "assets": []
 }
