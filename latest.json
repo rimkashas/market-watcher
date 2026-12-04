@@ -7,6 +7,11 @@
  "edition": "Daily refresh 2026-12-04",
  "sections": [
   {
+   "id": "exec",
+   "nav": "Exec",
+   "html": "<section class=\"block card wk wk-exec\"><h2>Executive summary</h2><style>.wk-exec ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.wk-exec li{position:relative;padding-left:1.15em;font-size:.92rem;line-height:1.5;font-variant-numeric:tabular-nums}.wk-exec li::before{content:\"•\";position:absolute;left:0;color:var(--dim)}.wk-exec strong{font-weight:600}#ahead.ds-detail{margin-top:0}@media (max-width:560px){.wk-exec li{font-size:.86rem;line-height:1.45}}</style><ul class=\"wk-exec-list\"><li><strong>CASH</strong>, 100% cash. <strong>BULL</strong> needs a close of at least <strong>$62.8k</strong>, +18.4%.</li><li><strong>Liquidity is still not growing</strong>, and a <strong>crypto-security scare</strong> has knocked Bitcoin to a two-year low.</li><li><strong>7d</strong> Base <strong>44%</strong> (−1 pp) · Bull <strong>13%</strong> (+1 pp) · Bear <strong>43%</strong> (0 pp). <strong>1m</strong> Base <strong>38%</strong> (−1 pp) · Bull <strong>16%</strong> (−1 pp) · Bear <strong>46%</strong> (+2 pp).</li><li><strong>BTC $51.7k, −12.7%</strong> in 24h (−13.8% over 7 days). Slow <strong>−321</strong> (−108 vs yesterday, −182 over the week).</li><li>Confirm <strong>5 green / 0 yellow / 2 red</strong> vs CASH. Valuation ST <strong>−0.88</strong> / LT <strong>−0.89</strong> (Deep value).</li></ul></section>"
+  },
+  {
    "id": "system",
    "nav": "System",
    "html": "<section class=\"block card wk wk-system\"><h2>System now <span class=\"tag\">RSDH v12.4 · Dec 3</span></h2><div class=\"wk-state\"><span class=\"wk-badge neg\">CASH</span><span class=\"wk-i\"><span class=\"wk-k\">Crypto</span><b>0%</b></span><span class=\"wk-i\"><span class=\"wk-k\">BTC</span><b>$52.9k</b></span><span class=\"wk-i\"><span class=\"wk-k\">Stance</span><b>Defensive</b></span><span class=\"wk-asof\">Bar Dec 3 close · Latest</span></div><div class=\"wk-alloc\"><span class=\"wk-seg cash\" style=\"width:100%\">CASH 100%</span></div><div class=\"wk-two\"><table class=\"wk-t\"><thead><tr><th>Score</th><th class=\"num\">Now</th><th>Threshold</th><th class=\"num\">Gap</th><th class=\"num\">1w Δ</th></tr></thead><tbody><tr class=\"s-neg\"><td>Slow</td><td class=\"num\">-321</td><td class=\"th\">&gt; +10 BULL · &le; -90 disarm</td><td class=\"num\">+331</td><td class=\"num\">−182</td></tr><tr class=\"s-neg\"><td>Fast</td><td class=\"num\">-101</td><td class=\"th\">&gt; +10 on · &lt; -10 off</td><td class=\"num\">+111</td><td class=\"num\">±0</td></tr><tr class=\"s-neg\"><td>BTC vs SMA250</td><td class=\"num\">$52.9k</td><td class=\"th\">$72.1k</td><td class=\"num\">−26.7%</td><td class=\"num\">—</td></tr><tr class=\"s-neg\"><td>Bear-exit closes</td><td class=\"num\">20</td><td class=\"th\">&ge; 4 · Slow &lt; +100</td><td class=\"num\">—</td><td class=\"num\">—</td></tr></tbody></table><table class=\"wk-t wk-trig\"><thead><tr><th>Next change</th><th>Rule</th><th class=\"num\">Next close</th><th class=\"num\">Held 7d</th><th class=\"num\">vs BTC</th></tr></thead><tbody><tr><td><b>BULL</b> <small>BULL 70%</small></td><td class=\"th\">Slow &gt; +10</td><td class=\"num\">≥ $62.8k</td><td class=\"num\">≥ $62.6k</td><td class=\"num\">+18.4%</td></tr><tr><td><b>Fast on</b></td><td class=\"th\">Fast &gt; +10</td><td class=\"num\">≥ $87.3k</td><td class=\"num\">≥ $87.3k</td><td class=\"num\">+65.2%</td></tr></tbody></table><p class=\"wk-src\">BTC closes · Binance daily · Estimated</p></div></section>"
@@ -54,7 +59,7 @@
   {
    "id": "news",
    "nav": "News",
-   "html": "<section class=\"block card news-card\"><h2>Top news <span class=\"tag soft\">2026-12-04 06:24 Vilnius (UTC+2)</span></h2><ul class=\"news-list\"><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target\" rel=\"noopener\" target=\"_blank\">Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target</a></div><div class=\"news-blurb\"> Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash.</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs\" rel=\"noopener\" target=\"_blank\">Trump signs law making data centers pay their own grid costs</a></div><div class=\"news-blurb\"> The law covers AI data centers and crypto mining sites and follows a pledge…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express\" rel=\"noopener\" target=\"_blank\">Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express</a></div><div class=\"news-blurb\"> Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720\" rel=\"noopener\" target=\"_blank\">Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust</a></div><div class=\"news-blurb\"> Mark Cuban says crypto failed to deliver new apps via smart contracts and is…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027\" rel=\"noopener\" target=\"_blank\">Bitcoin Core developers promise quantum fix proposals by end of January 2027</a></div><div class=\"news-blurb\"> \"We are making the availability of post-quantum signatures in Bitcoin our top priority.</div></li></ul></section>"
+   "html": "<section class=\"block card news-card\"><h2>Top news <span class=\"tag soft\">2026-12-04 12:20 Vilnius (UTC+2)</span></h2><ul class=\"news-list\"><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles\" rel=\"noopener\" target=\"_blank\">Hardware wallet implants may share a source, Mark Karpelès says</a></div><div class=\"news-blurb\"> Three implant variants share elements that could point to the same attacker or related…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales\" rel=\"noopener\" target=\"_blank\">Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings</a></div><div class=\"news-blurb\"> Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130\" rel=\"noopener\" target=\"_blank\">Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target</a></div><div class=\"news-blurb\"> Metaplanet withdrew its target of holding 100.</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720\" rel=\"noopener\" target=\"_blank\">Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust</a></div><div class=\"news-blurb\"> Mark Cuban says crypto failed to deliver new apps via smart contracts and is…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum\" rel=\"noopener\" target=\"_blank\">'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections</a></div><div class=\"news-blurb\"> Coinbase is making quantum-resistant security its top priority after a U.S.</div></li></ul></section>"
   },
   {
    "id": "onchain",
@@ -2851,26 +2856,26 @@
    },
    "gate": {
     "7d": {
-     "n": 55,
-     "n_live": 13,
+     "n": 56,
+     "n_live": 14,
      "n_backtest": 42,
-     "brier_raw": 0.4803,
-     "brier_cal": 0.4996,
+     "brier_raw": 0.483,
+     "brier_cal": 0.5025,
      "min_n": 20,
      "pass": false,
      "shown": "raw",
      "reason": "calibrated not yet better than raw"
     },
     "1m": {
-     "n": 13,
+     "n": 14,
      "n_live": 0,
-     "n_backtest": 13,
-     "brier_raw": 0.5927,
-     "brier_cal": 0.6409,
+     "n_backtest": 14,
+     "brier_raw": 0.5901,
+     "brier_cal": 0.6368,
      "min_n": 20,
      "pass": false,
      "shown": "raw",
-     "reason": "only 13 of 20 matured calibrated calls"
+     "reason": "only 14 of 20 matured calibrated calls"
     }
    },
    "shown": {
@@ -2894,12 +2899,12 @@
    },
    "per_horizon": {
     "7d": {
-     "n": 61,
+     "n": 62,
      "w": 0.35,
      "freq": {
-      "Base": 62.5,
-      "Bull": 1.6,
-      "Bear": 35.9
+      "Base": 61.5,
+      "Bull": 1.5,
+      "Bear": 36.9
      },
      "raw": {
       "Base": 44,
@@ -2913,12 +2918,12 @@
      }
     },
     "1m": {
-     "n": 43,
+     "n": 44,
      "w": 0.35,
      "freq": {
-      "Base": 23.9,
-      "Bull": 2.2,
-      "Bear": 73.9
+      "Base": 23.4,
+      "Bull": 2.1,
+      "Bear": 74.5
      },
      "raw": {
       "Base": 38,
@@ -2934,20 +2939,20 @@
    },
    "backtest": {
     "7d": {
-     "n": 61,
-     "n_adjusted": 55,
-     "brier_raw": 0.4808,
-     "brier_cal": 0.4982,
-     "brier_raw_adjusted_only": 0.4803,
-     "brier_cal_adjusted_only": 0.4996
+     "n": 62,
+     "n_adjusted": 56,
+     "brier_raw": 0.4832,
+     "brier_cal": 0.5009,
+     "brier_raw_adjusted_only": 0.483,
+     "brier_cal_adjusted_only": 0.5026
     },
     "1m": {
-     "n": 43,
-     "n_adjusted": 13,
-     "brier_raw": 0.5986,
-     "brier_cal": 0.6132,
-     "brier_raw_adjusted_only": 0.5927,
-     "brier_cal_adjusted_only": 0.6409
+     "n": 44,
+     "n_adjusted": 14,
+     "brier_raw": 0.5976,
+     "brier_cal": 0.6125,
+     "brier_raw_adjusted_only": 0.5901,
+     "brier_cal_adjusted_only": 0.6368
     }
    },
    "error": null
@@ -3162,7 +3167,14 @@
     "trend": -1,
     "accumulate": false
    }
-  }
+  },
+  "exec": [
+   "**CASH**, 100% cash. **BULL** needs a close of at least **$62.8k**, +18.4%.",
+   "**Liquidity is still not growing**, and a **crypto-security scare** has knocked Bitcoin to a two-year low.",
+   "**7d** Base **44%** (−1 pp) · Bull **13%** (+1 pp) · Bear **43%** (0 pp). **1m** Base **38%** (−1 pp) · Bull **16%** (−1 pp) · Bear **46%** (+2 pp).",
+   "**BTC $51.7k, −12.7%** in 24h (−13.8% over 7 days). Slow **−321** (−108 vs yesterday, −182 over the week).",
+   "Confirm **5 green / 0 yellow / 2 red** vs CASH. Valuation ST **−0.88** / LT **−0.89** (Deep value)."
+  ]
  },
  "macro": {
   "date": "2026-12-04",
