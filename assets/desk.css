@@ -255,3 +255,24 @@ table.wk-trig td:nth-child(3),table.wk-trig td:nth-child(4){font-weight:600;colo
 .wk-val .wk-wow{color:var(--muted);font-variant-numeric:tabular-nums}
 .wk-val .wk-wow.pos{color:var(--pos)} .wk-val .wk-wow.neg{color:var(--neg)}
 @media (max-width:560px){.wk-val{grid-template-columns:1fr}.wk-val-i + .wk-val-i{border-left:0;padding-left:0;border-top:1px solid var(--border);padding-top:10px;margin-top:4px}.wk-val .wk-score{font-size:24px}}
+
+/* ── executive summary (2026-12-04): top-of-page bullets; also inlined in the section HTML ── */
+.wk-exec ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.wk-exec li{position:relative;padding-left:1.15em;font-size:.92rem;line-height:1.5;font-variant-numeric:tabular-nums}
+.wk-exec li::before{content:"•";position:absolute;left:0;color:var(--dim)}
+.wk-exec strong{font-weight:600}
+#ahead.ds-detail{margin-top:0}
+@media (max-width:560px){.wk-exec li{font-size:.86rem;line-height:1.45}}
+
+/* 2026-12-19 collapsible detail */
+details.dx{margin-top:14px;border-top:1px solid rgba(0,0,0,.08)}
+details.dx>summary{list-style:none;cursor:pointer;padding:10px 0 4px;font:500 13px/1.3 "IBM Plex Sans",sans-serif;color:#555;-webkit-tap-highlight-color:transparent}
+details.dx>summary::-webkit-details-marker{display:none}
+details.dx>summary .dx-l::before{content:"+ ";font-weight:600}
+details.dx[open]>summary .dx-l::before{content:"− "}
+details.dx[open]>summary .dx-l{color:#111}
+details.dx>summary:hover .dx-l{text-decoration:underline}
+.dx-b{padding-top:6px}
+.dx-all{text-align:right;margin:0 0 4px}
+.dx-all button{font:500 12px "IBM Plex Sans",sans-serif;background:none;border:1px solid rgba(0,0,0,.15);border-radius:4px;padding:4px 10px;color:#444;cursor:pointer}
+
