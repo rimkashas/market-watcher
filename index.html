@@ -9,21 +9,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/paper.css">
-<link rel="stylesheet" href="assets/desk.css?v=20261219">
+<link rel="stylesheet" href="assets/paper.css?v=20261224">
+<link rel="stylesheet" href="assets/desk.css?v=20261224">
 </head>
 <body>
 <header class="mh">
   <div class="mh-in">
-    <div class="mh-brand"><span class="mh-mark"></span>Market Watcher<span class="mh-sub">Crypto research desk</span></div>
+    <div class="mh-brand">Market Watcher</div>
     <div class="mh-meta"><span id="mh-date"></span><span id="mh-regime" class="mh-rg"></span><span id="mh-upd" class="mh-upd"></span></div>
   </div>
   <nav class="mn" id="mn" aria-label="Sections"></nav>
 </header>
-<main class="wrap" id="desk-main"><p class="desk-load">Loading…</p></main>
+<main class="wrap" id="desk-main">
+  <div class="sk-wrap" aria-busy="true" aria-label="Loading dashboard">
+    <div class="sk-bar sk-h"></div>
+    <div class="sk-bar" style="width:72%"></div>
+    <div class="sk-bar" style="width:88%"></div>
+    <div class="sk-bar" style="width:64%"></div>
+    <div class="sk-bar" style="width:54%"></div>
+    <div class="sk-two"><div class="sk-block"></div><div class="sk-block"></div></div>
+    <div class="sk-two"><div class="sk-block"></div><div class="sk-block"></div></div>
+  </div>
+</main>
 <footer class="mf" id="mf"></footer>
 <script>
-// Static shell: everything day-specific comes from ./latest.json (export_paper_desk.py, Friday 06:00 pipeline).
+// Static shell: everything day-specific comes from ./latest.json (export_paper_desk.py).
 (async function () {
   const main = document.getElementById("desk-main");
   let d;
@@ -36,13 +46,13 @@
     return;
   }
   const t = s => String(s == null ? "" : s);
-  document.title = d.date ? `Market Watcher · ${d.date}` : "Market Watcher";
+  document.title = d.date ? `Market Watcher — ${d.date}` : "Market Watcher";
   const dt = d.date ? new Date(d.date + "T12:00:00") : null;
   document.getElementById("mh-date").textContent = dt ? dt.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" }) : "";
   const rg = document.getElementById("mh-regime");
   if (d.regime) { rg.textContent = d.regime; rg.classList.add(t(d.regime_class)); } else rg.remove();
   document.getElementById("mh-upd").textContent = d.updated ? t(d.updated).replace(/^\d{4}-\d{2}-\d{2}\s*/, "") : "";
-  document.getElementById("mf").textContent = d.date ? `Market Watcher · ${d.date}` : "";
+  document.getElementById("mf").textContent = d.date ? `Market Watcher, ${d.date}` : "";
 
   const nav = document.getElementById("mn");
   main.innerHTML = "";
@@ -50,7 +60,7 @@
     const sec = document.createElement("section");
     sec.className = "ds ds-" + s.id + (i > 1 ? " ds-detail" : "");
     sec.id = s.id;
-    sec.innerHTML = s.html;          // rendered + escaped server-side by the exporter
+    sec.innerHTML = s.html;
     main.appendChild(sec);
     const a = document.createElement("a");
     a.href = "#" + s.id;
@@ -58,14 +68,14 @@
     nav.appendChild(a);
   });
 
-
   // Collapse detail behind <details> so the visible page alone gives the whole picture.
   const FULL = { leading: "leading indicators", rsdh: "RSDH internals & history", onchain: "on-chain metrics", structure: "leverage & structure", corr: "correlations", summary: "all raw metrics", scorecard: "markets", roc: "rate of change" };
-  const PART = { valuation: [".wk-two", "bands, levels & on-chain detail"], view: [".og-grid", "full outlook grid"], complements: [".wk-two ~ .wk-two", "more confirm tables"], macro: [".mx-st > h3:nth-of-type(3)", "full macro breakdown"] };
-  function fold(box, start, label) {
+  const PART = { valuation: [".wk-two", "bands, levels & on-chain detail"], view: [".og-grid", "full outlook grid"], complements: [".wk-two ~ .wk-two", "more confirm tables"], macro: [".mx-st > h3:nth-of-type(3)", "signals"] };
+  function fold(box, start, label, secId) {
     if (!box || !start || start.parentNode !== box) return;
     const det = document.createElement("details");
     det.className = "dx";
+    det.dataset.sec = secId;
     const sm = document.createElement("summary");
     sm.innerHTML = '<span class="dx-l">Show ' + label + '</span>';
     det.appendChild(sm);
@@ -77,40 +87,97 @@
     box.appendChild(det);
   }
   [...main.children].forEach(sec => {
-    const inner = sec.firstElementChild && sec.firstElementChild.tagName === "SECTION" ? sec.firstElementChild : sec;
+    const inner = sec.querySelector(":scope > section") || sec;
     try {
       if (FULL[sec.id]) {
-        const h2 = inner.querySelector(":scope > h2");
-        fold(inner, h2 ? h2.nextSibling : inner.firstChild, FULL[sec.id]);
+        let h2 = inner.querySelector(":scope > h2");
+        if (!h2) {
+          h2 = document.createElement("h2");
+          h2.textContent = sec.id === "summary" ? "Raw metrics" : FULL[sec.id];
+          inner.insertBefore(h2, inner.firstChild);
+        }
+        fold(inner, h2.nextSibling, FULL[sec.id], sec.id);
       } else if (PART[sec.id]) {
         const st = inner.querySelector(PART[sec.id][0]);
-        if (st) fold(st.parentNode, st, PART[sec.id][1]);
+        if (st) fold(st.parentNode, st, PART[sec.id][1], sec.id);
       } else if (sec.id === "news") {
         const li = inner.querySelectorAll(".news-list > li");
         if (li.length > 3) {
           const ul2 = document.createElement("ul"); ul2.className = "news-list";
           [...li].slice(3).forEach(x => ul2.appendChild(x));
-          const tmp = document.createElement("div"); tmp.appendChild(ul2);
-          inner.appendChild(tmp.firstChild);
-          fold(inner, ul2, (li.length - 3) + " more stories");
+          inner.appendChild(ul2);
+          fold(inner, ul2, (li.length - 3) + " more stories", sec.id);
         }
       }
     } catch (e) { /* never break the page over a fold */ }
   });
-  function openTo(el) { for (let p = el; p; p = p.parentElement) if (p.tagName === "DETAILS") p.open = true; const d = el.querySelector && el.querySelector("details.dx"); if (d) d.open = true; }
-  nav.addEventListener("click", e => { const a = e.target.closest("a"); const el = a && document.getElementById(a.hash.slice(1)); if (el) openTo(el); });
+
+  // Full-row clickable news items (preserve native anchor clicks & modifier keys).
+  main.querySelectorAll(".news-item").forEach(li => {
+    const a = li.querySelector(".news-head a");
+    if (!a || !a.href) return;
+    li.addEventListener("click", e => {
+      if (e.target.closest("a")) return;
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) { window.open(a.href, "_blank", "noopener"); return; }
+      window.open(a.href, "_blank", "noopener");
+    });
+  });
+
+  const allDetails = () => [...main.querySelectorAll("details.dx")];
   const ctl = document.createElement("p"); ctl.className = "dx-all";
   ctl.innerHTML = '<button type="button">Expand all</button>';
   const btn = ctl.firstChild;
-  btn.addEventListener("click", () => { const all = [...main.querySelectorAll("details.dx")]; const op = !all.every(d => d.open); all.forEach(d => d.open = op); btn.textContent = op ? "Collapse all" : "Expand all"; });
   main.insertBefore(ctl, main.firstChild);
+
+  function syncUrlAndBtn() {
+    const all = allDetails();
+    const opened = all.filter(d => d.open).map(d => d.dataset.sec).filter(Boolean);
+    const allOpen = all.length > 0 && opened.length === all.length;
+    btn.textContent = allOpen ? "Collapse all" : "Expand all";
+    const u = new URL(location.href);
+    u.searchParams.delete("all");
+    u.searchParams.delete("open");
+    if (allOpen) u.searchParams.set("all", "1");
+    else if (opened.length) u.searchParams.set("open", opened.join(","));
+    history.replaceState(null, "", u.pathname + (u.search ? u.search : "") + u.hash);
+  }
+
+  function openTo(el) {
+    for (let p = el; p; p = p.parentElement) if (p.tagName === "DETAILS") p.open = true;
+    const d = el.querySelector && el.querySelector("details.dx");
+    if (d) d.open = true;
+    syncUrlAndBtn();
+  }
+
+  // Restore expand/collapse state from URL (?all=1 or ?open=id1,id2) + #hash target
+  const params = new URLSearchParams(location.search);
+  if (params.get("all") === "1") {
+    allDetails().forEach(d => d.open = true);
+  } else if (params.get("open")) {
+    const want = new Set(params.get("open").split(",").filter(Boolean));
+    allDetails().forEach(d => { if (want.has(d.dataset.sec)) d.open = true; });
+  }
+  if (location.hash) {
+    const el = document.getElementById(location.hash.slice(1));
+    if (el) openTo(el);
+  }
+  syncUrlAndBtn();
+
+  allDetails().forEach(d => d.addEventListener("toggle", syncUrlAndBtn));
+  nav.addEventListener("click", e => { const a = e.target.closest("a"); const el = a && document.getElementById(a.hash.slice(1)); if (el) openTo(el); });
+  btn.addEventListener("click", () => {
+    const all = allDetails();
+    const op = !all.every(d => d.open);
+    all.forEach(d => d.open = op);
+    syncUrlAndBtn();
+  });
 
   const links = [...nav.querySelectorAll("a")];
   const secs = links.map(a => document.getElementById(a.hash.slice(1)));
   function spy() {
     const y = nav.getBoundingClientRect().bottom + 16;
     let idx = 0;
-    secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= y) idx = i; });
+    secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top <= y) idx = i; });
     if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) idx = secs.length - 1;
     links.forEach((a, i) => a.classList.toggle("active", i === idx));
     const act = links[idx];
@@ -120,8 +187,6 @@
   window.addEventListener("scroll", spy, { passive: true });
   window.addEventListener("resize", spy);
   spy();
-  if (location.hash && document.getElementById(location.hash.slice(1)))
-    { openTo(document.getElementById(location.hash.slice(1))); document.getElementById(location.hash.slice(1)).scrollIntoView(); }
 })();
 </script>
 </body>
