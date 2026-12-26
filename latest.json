@@ -3,8 +3,8 @@
  "date": "2026-12-26",
  "regime": "Risk-off",
  "regime_class": "risk-off",
- "updated": "2026-12-26 06:11:49 Vilnius (UTC+2)",
- "edition": "Daily refresh 2026-12-19",
+ "updated": "2026-12-26 06:14:05 Vilnius (UTC+2)",
+ "edition": "Weekly refresh 2026-12-26",
  "sections": [
   {
    "id": "exec",
@@ -59,7 +59,7 @@
   {
    "id": "news",
    "nav": "News",
-   "html": "<section class=\"block card news-card\"><h2>Top news <span class=\"tag soft\">2026-12-26 06:13 Vilnius (UTC+2)</span></h2><ul class=\"news-list\"><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach\" rel=\"noopener\" target=\"_blank\">Lido operator Launchnodes to exit Ethereum validators following security breach</a></div><div class=\"news-blurb\"> An onchain analysis estimates that validators holding $289 million in Ether stopped performing their…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061\" rel=\"noopener\" target=\"_blank\">Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack</a></div><div class=\"news-blurb\"> This Christmas, we look back at 12 of the biggest stories that defined the…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/385405/10-most-hyped-crypto-projects-2026\" rel=\"noopener\" target=\"_blank\">The 10 Most-Hyped Crypto Projects of 2026</a></div><div class=\"news-blurb\"> Crypto traders spent part of 2026 betting on oil.</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary\" rel=\"noopener\" target=\"_blank\">Bitcoin went mainstream, but can it stay revolutionary?</a></div><div class=\"news-blurb\"> As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking\" rel=\"noopener\" target=\"_blank\">The Year in AI Security 2026: The Machines Start Hacking on Their Own</a></div><div class=\"news-blurb\"> AI went from finding bugs for defenders to breaking into real systems on its…</div></li></ul></section>"
+   "html": "<section class=\"block card news-card\"><h2>Top news <span class=\"tag soft\">2026-12-26 06:14 Vilnius (UTC+2)</span></h2><ul class=\"news-list\"><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach\" rel=\"noopener\" target=\"_blank\">Lido operator Launchnodes to exit Ethereum validators following security breach</a></div><div class=\"news-blurb\"> An onchain analysis estimates that validators holding $289 million in Ether stopped performing their…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061\" rel=\"noopener\" target=\"_blank\">Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack</a></div><div class=\"news-blurb\"> This Christmas, we look back at 12 of the biggest stories that defined the…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/385405/10-most-hyped-crypto-projects-2026\" rel=\"noopener\" target=\"_blank\">The 10 Most-Hyped Crypto Projects of 2026</a></div><div class=\"news-blurb\"> Crypto traders spent part of 2026 betting on oil.</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary\" rel=\"noopener\" target=\"_blank\">Bitcoin went mainstream, but can it stay revolutionary?</a></div><div class=\"news-blurb\"> As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original…</div></li><li class=\"news-item\"><div class=\"news-head\"><a href=\"https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking\" rel=\"noopener\" target=\"_blank\">The Year in AI Security 2026: The Machines Start Hacking on Their Own</a></div><div class=\"news-blurb\"> AI went from finding bugs for defenders to breaking into real systems on its…</div></li></ul></section>"
   },
   {
    "id": "onchain",
@@ -2686,11 +2686,11 @@
    },
    "gate": {
     "7d": {
-     "n": 71,
-     "n_live": 29,
+     "n": 72,
+     "n_live": 30,
      "n_backtest": 42,
-     "brier_raw": 0.4818,
-     "brier_cal": 0.4945,
+     "brier_raw": 0.4809,
+     "brier_cal": 0.4929,
      "min_n": 20,
      "pass": false,
      "shown": "raw",
@@ -2729,12 +2729,12 @@
    },
    "per_horizon": {
     "7d": {
-     "n": 77,
+     "n": 78,
      "w": 0.35,
      "freq": {
-      "Base": 62.5,
+      "Base": 63.0,
       "Bull": 1.2,
-      "Bear": 36.2
+      "Bear": 35.8
      },
      "raw": {
       "Base": 52,
@@ -2769,12 +2769,12 @@
    },
    "backtest": {
     "7d": {
-     "n": 77,
-     "n_adjusted": 71,
-     "brier_raw": 0.482,
-     "brier_cal": 0.4936,
-     "brier_raw_adjusted_only": 0.4818,
-     "brier_cal_adjusted_only": 0.4943
+     "n": 78,
+     "n_adjusted": 72,
+     "brier_raw": 0.4812,
+     "brier_cal": 0.4921,
+     "brier_raw_adjusted_only": 0.4809,
+     "brier_cal_adjusted_only": 0.4926
     },
     "1m": {
      "n": 64,
