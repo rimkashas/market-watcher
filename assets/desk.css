@@ -238,3 +238,5 @@ details.dx>summary:hover .dx-l{text-decoration:underline}
   .wk-val .wk-score{font-size:24px}
   .wk-exec li{font-size:.86rem;line-height:1.45}
 }
+/* Caveat under the Week ahead scenario odds (Pijus approved 2026-12-29): muted body text, no badge/border. */
+.odds-caveat{margin:10px 0 0;font-size:12px;line-height:1.45;font-weight:400;color:var(--muted)}

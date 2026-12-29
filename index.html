@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/paper.css?v=20261224">
-<link rel="stylesheet" href="assets/desk.css?v=20261224">
+<link rel="stylesheet" href="assets/desk.css?v=20261229">
 </head>
 <body>
 <header class="mh">
@@ -67,6 +67,15 @@
     a.textContent = s.nav;
     nav.appendChild(a);
   });
+
+  // Caveat under the scenario odds (Pijus approved 2026-12-29): one muted line, kept on every load.
+  const wk = document.querySelector("#ahead .wk-week");
+  if (wk && !wk.querySelector(".odds-caveat")) {
+    const cav = document.createElement("p");
+    cav.className = "odds-caveat";
+    cav.textContent = "Scenario odds are judgmental and not yet validated.";
+    wk.appendChild(cav);
+  }
 
   // Collapse detail behind <details> so the visible page alone gives the whole picture.
   const FULL = { leading: "leading indicators", rsdh: "RSDH internals & history", onchain: "on-chain metrics", structure: "leverage & structure", corr: "correlations", summary: "all raw metrics", scorecard: "markets", roc: "rate of change" };
