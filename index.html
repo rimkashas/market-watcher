@@ -121,6 +121,17 @@
     } catch (e) { /* never break the page over a fold */ }
   });
 
+  // BTC vs S&P 500 line (Pijus approved 2026-12-31): keep it under the Corr heading, outside the collapsed detail.
+  try {
+    const xa = main.querySelector("#corr .xa-btcspx");
+    const cdet = main.querySelector("#corr details.dx");
+    if (xa && cdet && cdet.contains(xa)) {
+      const st = xa.previousElementSibling && xa.previousElementSibling.tagName === "STYLE" ? xa.previousElementSibling : null;
+      if (st) cdet.parentNode.insertBefore(st, cdet);
+      cdet.parentNode.insertBefore(xa, cdet);
+    }
+  } catch (e) { /* never break the page */ }
+
   // Full-row clickable news items (preserve native anchor clicks & modifier keys).
   main.querySelectorAll(".news-item").forEach(li => {
     const a = li.querySelector(".news-head a");
